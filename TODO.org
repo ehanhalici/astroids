@@ -1,0 +1,9 @@
+[ ] astroidler çarpışssınlar ve farklı yönlere fırlasınlar
+[ ] ship ile bullet ı birleştir. Şu anda ayrı olarak işleniyorlar
+[ ] astroidin hızı asla 0 olmasın
+[ ] astroidler ortada hızlanmasın. sadece kaybolunca daha hızlı gelsin
+[ ] parçalanan astroidler yine ayrı yerlere dağılsın. ortada durmasın. veya bir anda fırlamasın
+[ ] çok küçük astroidler can sıkıcı bir türlü tutturamıyorum
+[ ] ship dönüşü hızlı ama hassas değil bir türlü tutturamıyorum
+[ ] astroid parçalanınca parçaları dağılsın. orta kontaları farklı olsun
+[ ] bullet limiti koy. astroid vurdukça limiti arttır. belli süreler içinde de bullet i arttır 0 olursa ortada kalmasın
